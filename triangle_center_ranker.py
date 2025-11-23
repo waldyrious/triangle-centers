@@ -1,42 +1,24 @@
+from etc_parser import parse_etc_file, get_in_triangle_centers
 import numpy as np
-import sys
 
-# --- 1. Data Definition ---
+# --- 1. Data Loading and Filtering ---
 
-CENTERS = {
-    1: "Incenter",
-    2: "Centroid",
-    3: "Circumcenter",
-    4: "Orthocenter",
-    5: "Nine-Point Center",
-    6: "Symmedian Point",
-    7: "Gergonne Point",
-    8: "Nagel Point",
-    9: "Mittenpunkt",
-    10: "Spieker Center",
-    11: "Feuerbach Point",
-    12: "Feuerbach's Perspector",
-    13: "Fermat Point",
-    14: "2nd Fermat Point",
-    15: "1st Isodynamic Point",
-    16: "2nd Isodynamic Point",
-    17: "1st Napoleon Point",
-    18: "2nd Napoleon Point",
-    19: "Clawson Point",
-    20: "de Longchamps Point",
-}
+def get_in_triangle_data():
+    """
+    Loads all centers and lines, then filters for those known to be
+    inside the triangle.
+    """
+    all_centers, all_lines = parse_etc_file('etc.txt')
+    in_triangle_ids = get_in_triangle_centers()
 
-# Known collinearities
-ALL_LINES = [
-    {2, 3, 4, 5, 20},  # Euler Line
-    {1, 2, 10},
-    {1, 5, 11},
-    {1, 7, 9},
-    {2, 8, 10},
-    {3, 6, 15, 16}, # Brocard Axis
-    {3, 13, 14},
-    {4, 8},
-]
+    in_triangle_centers = {k: v for k, v in all_centers.items() if k in in_triangle_ids}
+
+    in_triangle_lines = []
+    for line in all_lines:
+        if all(center_id in in_triangle_centers for center_id in line):
+            in_triangle_lines.append(line)
+
+    return in_triangle_centers, in_triangle_lines
 
 # --- 2. Adjacency Matrix Construction ---
 
@@ -47,7 +29,7 @@ def build_adjacency_matrix(centers, lines):
     center_ids = sorted(list(centers.keys()))
     num_centers = len(center_ids)
     id_to_idx = {center_id: i for i, center_id in enumerate(center_ids)}
-    
+
     adj_matrix = np.zeros((num_centers, num_centers))
 
     for line in lines:
@@ -63,76 +45,53 @@ def build_adjacency_matrix(centers, lines):
 
 # --- 3. PageRank-like Calculation ---
 
-def rank_centers(adj_matrix, damping_factor=0.85, max_iterations=100, tol=1.0e-6):
+def rank_centers(adj_matrix, max_iterations=1000, tol=1.0e-6):
     """
-    Ranks centers based on their collinearity using a PageRank-like algorithm.
+    Ranks centers based on their collinearity using a simple iterative method.
     """
     num_centers = adj_matrix.shape[0]
     if num_centers == 0:
         return np.array([])
-        
+
     ranks = np.ones(num_centers) / num_centers
-    
-    transition_matrix = (1 - damping_factor) / num_centers * np.ones((num_centers, num_centers))
-    
-    row_sums = adj_matrix.sum(axis=1, keepdims=True)
-    with np.errstate(divide='ignore', invalid='ignore'):
-        link_matrix = np.nan_to_num(adj_matrix / row_sums)
-        
-    transition_matrix += damping_factor * link_matrix
 
     for _ in range(max_iterations):
         prev_ranks = ranks.copy()
-        ranks = transition_matrix.T @ ranks
+        ranks = adj_matrix @ prev_ranks
+        # Normalize the ranks
+        rank_sum = ranks.sum()
+        if rank_sum == 0:
+            return ranks # Avoid division by zero if all ranks are zero
+        ranks /= rank_sum
+
+        # Check for convergence
         if np.linalg.norm(ranks - prev_ranks, ord=2) < tol:
             break
-            
+
     return ranks
 
 # --- 4. Main Execution ---
 
-def run_ranking(max_center):
-    """
-    Runs the ranking for all centers up to max_center.
-    """
-    filtered_centers = {k: v for k, v in CENTERS.items() if k <= max_center}
-    
-    filtered_lines = []
-    for line in ALL_LINES:
-        if all(center in filtered_centers for center in line):
-            filtered_lines.append(line)
+if __name__ == "__main__":
 
-    print(f"\n--- Ranking for Centers up to X({max_center}) ---")
-    print(f"Including {len(filtered_centers)} centers and {len(filtered_lines)} lines.")
-    
-    adjacency_matrix, center_id_to_idx = build_adjacency_matrix(filtered_centers, filtered_lines)
-    
+    centers, lines = get_in_triangle_data()
+
+    print(f"Analyzing {len(centers)} in-triangle centers with {len(lines)} lines.")
+
+    adjacency_matrix, center_id_to_idx = build_adjacency_matrix(centers, lines)
+
     final_ranks = rank_centers(adjacency_matrix)
-    
+
     idx_to_id = {i: center_id for center_id, i in center_id_to_idx.items()}
-    
+
     results = []
     for i, rank in enumerate(final_ranks):
         center_id = idx_to_id[i]
-        center_name = filtered_centers[center_id]
+        center_name = centers[center_id]
         results.append((f"X({center_id}) {center_name}", rank))
-        
+
     results.sort(key=lambda x: x[1], reverse=True)
-    
-    print("\n--- Center Rankings ---")
+
+    print("\n--- In-Triangle Center Rankings ---")
     for i, (name, rank) in enumerate(results):
-        print(f"{i+1}. {name:<25} | Rank: {rank:.4f}")
-        
-    return {name.split(' |')[0]: rank for name, rank in results}
-
-
-if __name__ == "__main__":
-    if len(sys.argv) > 1:
-        try:
-            max_center_arg = int(sys.argv[1])
-            run_ranking(max_center_arg)
-        except ValueError:
-            print("Please provide a valid integer for max_center.")
-    else:
-        # Default run
-        run_ranking(20)
+        print(f"{i+1}. {name:<45} | Rank: {rank:.4f}")
