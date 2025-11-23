@@ -1,0 +1,1274 @@
+# Encyclopedia of Triangle Centers (ETC)
+
+## Introduction
+
+*Long ago,* someone drew a triangle and three segments across it. Each
+segment started at a vertex and stopped at the midpoint of the opposite
+side. The segments met in a point. The person was impressed and repeated
+the experiment on a different shape of triangle. Again the segments met
+in a point. The person drew yet a third triangle, very carefully, with
+the same result. He told his friends. To their surprise and delight, the
+coincidence worked for them, too. Word spread, and the magic of the
+three segments was regarded as the work of a higher power.
+
+Centuries passed, and someone **proved** that the three medians do
+indeed concur in a point, now called the centroid. The ancients
+found other points, too, now called the incenter, circumcenter, and
+orthocenter. More centuries passed, more special points were
+discovered, and a definition of triangle center emerged. Like the
+definition of continuous function, this definition is satisfied by
+infinitely many objects, of which only finitely many will ever be
+published.
+
+The Encyclopedia of Triangle Centers (ETC) extends a list of
+400 triangle centers published in the 1998 book
+[Triangle Centers and Central Triangles](https://faculty.evansville.edu/ck6/encyclopedia/tcct.html).
+
+### Notation and coordinates
+
+The reference triangle is ABC, with sidelengths a,b,c.
+Each triangle center P has homogeneous trilinear coordinates,
+or simply trilinears, of the form x : y : z.
+This means that there is a nonzero function h of (a,b,c) such that
+
+x = hx', y = hy', z = hz',
+
+where x', y', z' denote the directed distances from P to sidelines BC,
+CA, AB. Likewise, u : v : w are *barycentrics*
+if there is a function k of (a,b,c) such that
+
+u = ku', v = kv', w = kw',
+
+where u', v', w' denote the signed areas of triangles PBC, PCA, PAB.
+Both coordinate systems are widely used;
+if trilinears for a point are x : y : z, then barycentrics are ax : by : cz.
+
+## Centers X(1) - X(100)
+
+------------------------------------------------------------------------
+
+      X(1) = INCENTER
+
+Trilinears    1 : 1 : 1
+Barycentrics    a : b : c
+Barycentrics    sin A : sin B : sin C
+Tripolars    Sqrt[b c (b + c - a)] : :
+Tripolars    sec A' : : , where A'B'C' is the excentral triangle
+
+X(1) lies on these lines: {2, 8}, {3, 35}, {4, 33}, {5, 11}, {6, 9}, {7, 20}, {19, 28}, {21, 31}, {29, 92}, {30, 79}, {75, 86}, {88, 100}
+
+------------------------------------------------------------------------
+
+      X(2) = CENTROID
+
+Trilinears    1/a : 1/b : 1/c
+Trilinears    bc : ca : ab
+Trilinears    csc A : csc B : csc C
+Trilinears    cos A + cos B cos C : cos B + cos C cos A : cos C + cos A cos B
+Trilinears    sec A + sec B sec C : sec B + sec C sec A : sec C + sec A sec B
+Trilinears    cos A + cos(B - C) : cos B + cos(C - A) : cos C + cos(A - B)
+Trilinears    cos B cos C - cos(B - C) : cos C cos A - cos(C - A) : cos A cos B - cos(A - B)
+Trilinears    tan(A/2) + cot(A/2) : :
+Trilinears    1 + csc A/2 sin B/2 sin C/2 : :
+Barycentrics    1 : 1 : 1
+Tripolars    Sqrt[2(b^2 + c^2) - a^2] : :
+
+X(2) lies on these lines: {1, 8}, {3, 4}, {6, 69}, {7, 9}, {11, 55}, {12, 56}, {13, 16}, {14, 15}, {17, 62}, {18, 61}, {32, 83}, {37, 75}, {39, 76}, {44, 89}, {45, 88}, {54, 68}, {95, 97}
+
+------------------------------------------------------------------------
+
+      X(3) = CIRCUMCENTER
+
+Trilinears    cos A : cos B : cos C
+Trilinears    a(b^2 + c^2 - a^2 ) : b(c^2 + a^2 - b^2 ) : c(a^2 + b^2 - c^2 )
+Barycentrics    sin 2A : sin 2B : sin 2C
+Barycentrics    tan B + tan C : tan C + tan A: tan A + tan B
+Barycentrics    S^2 - SB SC : :
+Barycentrics    1 - cot B cot C : :
+Tripolars    1 : 1 : 1
+
+X(3) lies on these lines: {1, 35}, {2, 4}, {6, 15}, {8, 100}, {9, 84}, {13, 17}, {14, 18}, {48, 71}, {54, 97}, {63, 72}, {76, 98}
+
+------------------------------------------------------------------------
+
+      X(4) = ORTHOCENTER
+
+Trilinears    sec A : sec B : sec C
+Trilinears    cos A - sin B sin C : cos B - sin C sin A : cos C - sin A sinB
+Trilinears    cos A - cos(B - C) : cos B - cos(C - A) : cos C - cos(A - B)
+Trilinears    sin B sin C - cos(B - C) : sin C sin A - cos(C - A) : sin A sin B - cos(A - B)
+Trilinears    csc A tan 3A - 2 sec 3A : :
+Trilinears    4 cos A - cos(B - C) - 3 sin B sin C : :
+Trilinears    cos A + cos(B - C) + 5 cos B cos C - 2 sin B sin C : :
+Barycentrics    1/SA : 1/SB : 1/SC
+Barycentrics    tan A : tan B : tan C
+Barycentrics    1/(b^2 + c^2 - a^2 ) : 1/(c^2 + a^2 - b^2 ) : 1/(a^2 + b^2 - c^2 )
+Tripolars    |cos A| : :
+Tripolars    |a(b^2 + c^2 - a^2)| : :
+
+X(4) lies on these lines: {1, 33}, {2, 3}, {6, 53}, {8, 72}, {9, 10}, {11, 56}, {12, 55}, {13, 61}, {14, 62}, {15, 17}, {16, 18}, {32, 98}, {46, 90}, {52, 68}, {57, 84}, {69, 76}
+
+------------------------------------------------------------------------
+
+      X(5) = NINE-POINT CENTER
+
+Trilinears    cos(B - C) : cos(C - A) : cos(A - B)
+Trilinears    cos A + 2 cos B cos C : :
+Trilinears    cos A - 2 sin B sin C
+Trilinears    bc[a^2 (b^2 + c^2 ) - (b^2 - c^2 )^2 ] : :
+Trilinears    2 sec A + sec B sec C : :
+Trilinears    cos B cos C + sin B sin C : :
+Trilinears    cos^2(B/2 - C/2) - sin^2(B/2 - C/2) : :
+Trilinears    cos A' : : , where A' is the angle formed by internal tangents to incircle and A-excircle
+Trilinears    cos A'' : : , where A'' is the angle formed by external tangents to B- and C-excircles
+Barycentrics    a cos(B - C) : b cos(C - A) : c cos(A - B)
+Barycentrics    a^2 (b^2 + c^2 ) - (b^2 - c^2 )^2
+Barycentrics    S^2 + SB SC : :
+Barycentrics    1 + cot B cot C : :
+Tripolars    Sqrt[a^6-3 a^4 b^2+3 a^2 b^4-b^6-3 a^4 c^2+3 a^2 b^2 c^2+b^4 c^2+3 a^2 c^4+b^2 c^4-c^6] : :
+
+X(5) lies on these lines: {1, 11}, {2, 3}, {6, 68}, {13, 18}, {14, 17}, {49, 54}, {51, 52}, {83, 98}
+
+------------------------------------------------------------------------
+
+      X(6) = SYMMEDIAN POINT (LEMOINE POINT, GREBE POINT)
+
+Trilinears    a : b : c
+Trilinears    sin A : sin B : sin C
+Trilinears    (1 + cos A)(1 - cos A + cos B + cos C) : :
+Trilinears    cot B/2 + cot C/2 : :
+Barycentrics    a^2 : b^2 : c^2
+Barycentrics    SB + SC : :
+Barycentrics    SA - SW : :
+Barycentrics    cot A - cot ω : :
+Barycentrics    cot B + cot C - cot A + cot ω : :
+Tripolars    b c Sqrt[2(b^2 + c^2) - a^2] : :
+
+X(6) lies on these lines: {1, 9}, {2, 69}, {3, 15}, {4, 53}, {5, 68}, {13, 14}, {17, 18}, {19, 34}, {24, 54}, {25, 51}, {31, 42}, {41, 48}, {43, 87}, {76, 83}, {88, 89}
+
+------------------------------------------------------------------------
+
+      X(7) = GERGONNE POINT
+
+Trilinears    bc/(b + c - a) : ca/(c + a - b) : ab/(a + b - c)
+Trilinears    sec^2 (A/2) : sec^2 (B/2) : sec^2 (C/2)
+Trilinears    1/(tan(B/2) + tan(C/2)) : 1/(tan(C/2) + tan(A/2)) : 1/(tan(A/2) + tan(B/2))
+Trilinears    (bc - S_A )/a : (ca - S_B )/b : (ab - S_C )/c
+Trilinears    (1 - cos A)a^-2 : :
+Barycentrics    1/(b + c - a) : 1/(c + a - b) : 1/(a + b - c)
+Barycentrics    tan A/2 : tan B/2 : tan C/2
+Barycentrics    bc - S_A : ca - S_B : ab - S_C
+Barycentrics    r_a : r_b : r_c , where r_a , r_b , r_c are the exradii
+Tripolars    (a - b - c)*Sqrt[-a*(a - b - c)*(a^2 + a*b - 2*b^2 + a*c + 4*b*c - 2*c^2)] : :
+
+X(7) lies on these lines: {1, 20}, {2, 9}, {8, 65}, {21, 56}, {27, 81}
+
+------------------------------------------------------------------------
+
+      X(8) = NAGEL POINT
+
+Trilinears    (b + c - a)/a : (c + a - b)/b : (a + b - c)/c
+Trilinears    csc^2 (A/2) : csc^2 (B/2) : csc^2 (C/2)
+Trilinears    (bc + S_A )/a : (ca + S_B )/b : (ab + S_C )/c
+Trilinears    (1 + cos A)a^-2 : :
+Trilinears    (r/R) - sin B sin C : :
+Barycentrics    b + c - a : c + a - b : a + b - c
+Barycentrics    cot A/2 : cot B/2 : cot C/2
+Barycentrics    square of semi-minor axis of A-Soddy ellipse : :
+Barycentrics    bc + S_A : ca + S_B : ab + S_C
+Tripolars    Sqrt[-a*(a^2 - a*b - 2*b^2 - a*c + 4*b*c - 2*c^2)] : :
+
+X(8) lies on these lines: {1, 2}, {3, 100}, {4, 72}, {7, 65}, {20, 40}, {21, 55}
+
+------------------------------------------------------------------------
+
+      X(9) = MITTENPUNKT
+
+Trilinears    b + c - a : c + a - b : a + b - c
+Trilinears    cot(A/2) : cot(B/2) : cot(C/2)
+Trilinears    a - s : b - s : c - s
+Trilinears    csc A + cot A : :
+Trilinears    csc A (1 + cos A) : :
+Trilinears    tan A' : : , where A'B'C' = excentral triangle
+Trilinears    d(a,b,c) : : , where d(a,b,c) = distance from A to the Gergonne line
+Trilinears    square of semi-minor axis of A-Soddy ellipse : :
+Barycentrics    a(b + c - a) : b(c + a - b) : c(a + b - c)
+Barycentrics    1 + cos A : 1 + cos B : 1 + cos C
+Tripolars    Sqrt[-(b*c*(a^4 - 2*a^2*b^2 + b^4 - 4*b^3*c - 2*a^2*c^2 + 6*b^2*c^2 - 4*b*c^3 + c^4))] : :
+
+X(9) lies on these lines: {1, 6}, {2, 7}, {3, 84}, {4, 10}, {21, 41}, {35, 90}, {46, 79}
+
+------------------------------------------------------------------------
+
+      X(10) = SPIEKER CENTER
+
+Trilinears    bc(b + c) : ca(c + a) : ab(a + b)
+Trilinears    1/(r cos A - s sin A) : :
+Trilinears    csc(A - U) : : , U as at X(572) and X(573)
+Trilinears    (cos B + cos C)/(1 - cos A) : :
+Trilinears    1 + 2 csc A/2 sin B/2 sin C/2 : :
+Trilinears    |AP(1)| + |AU(1)| : :
+Trilinears    (r/R) - 2 sin B sin C : :
+Barycentrics    b + c : c + a : a + b
+Barycentrics    semi-major axis of A-Soddy ellipse : :
+Tripolars    X(10) = Sqrt[-a^3 + 2*a*b^2 + b^3 - a*b*c + 2*a*c^2 + c^3] : :
+
+X(10) lies on these lines: {1, 2}, {4, 9}, {12, 65}, {21, 35}, {46, 63}, {75, 76}, {72, 83}
+
+------------------------------------------------------------------------
+
+      X(11) = FEUERBACH POINT
+
+Trilinears    1 - cos(B - C) : 1 - cos(C - A) : 1 - cos(A - B)
+Trilinears    sin^2 (B/2 - C/2) : :
+Trilinears    bc(b + c - a)(b - c)^2 : :
+Trilinears    1 - cos A - 2 cos B cos C : :
+Trilinears    1 + cos A - 2 sin B sin C : :
+Barycentrics    a(1 - cos(B - C)) : b(1 - cos(C - A)) : c(1 - cos(A -B))
+Barycentrics    (b + c - a)(b - c)^2 : :
+Tripolars    Sqrt[-((a - b - c)*(a^4 - 2*a^2*b^2 + b^4 + a^2*b*c + a*b^2*c - 2*b^3*c - 2*a^2*c^2 + a*b*c^2 + 2*b^2*c^2 - 2*b*c^3 + c^4))] : :
+
+X(11) lies on the following lines: {1, 5}, {2, 55}, {4, 56}, {30, 36}
+
+------------------------------------------------------------------------
+
+      X(12) = {X(1),X(5)}-HARMONIC CONJUGATE OF X(11)
+
+Trilinears    1 + cos(B - C) : 1 + cos(C - A) : 1 + cos(A -B) : :
+Trilinears    cos^2 (B/2 - C/2) : :
+Trilinears    1 + cos A + 2 cos B cos C : :
+Trilinears    1 - cos A + 2 sin B sin C : :
+Trilinears    bc(b + c)^2 /(b + c - a) : :
+Barycentrics    a(1 + cos(B - C)) : :
+Barycentrics    (b + c)^2 /(b + c - a) : :
+Tripolars    (a - b - c)*Sqrt[-(a^3 + a^2*b - a*b^2 - b^3 + a^2*c + 3*a*b*c + b^2*c - a*c^2 + b*c^2 - c^3)*(a^4 - 2*a^2*b^2 + b^4 + a^2*b*c - a*b^2*c - 2*b^3*c - 2*a^2*c^2 - a*b*c^2 + 2*b^2*c^2 - 2*b*c^3 + c^4)] : :
+
+X(12) lies on these lines: {1, 5}, {2, 56}, {4, 55}, {10, 65}, {30, 35}
+
+------------------------------------------------------------------------
+
+      X(13) = 1st ISOGONIC CENTER (FERMAT POINT, TORRICELLI POINT)
+
+Trilinears    csc(A + π/3) : csc(B + π/3) : csc(C + π/3)
+Trilinears    sec(A - π/6) : sec(B - π/6) : sec(C - π/6)
+Barycentrics    a^4 - 2(b^2 - c^2 )^2 + a^2 (b^2 + c^2 + 4*sqrt(3)*Area(ABC)) : :
+Barycentrics    (SA + Sqrt[3] S) (SB + SC) + 4 SB SC : :
+Tripolars    1/(a^4+a^2 b^2-2 b^4+a^2 c^2+4 b^2 c^2-2 c^4+2 Sqrt[3] a^2 S) : :
+
+X(13) lies on these lines: {2, 16}, {3, 17}, {4, 61}, {5, 18}, {6, 14}, {15, 30}
+
+------------------------------------------------------------------------
+
+      X(14) = 2nd ISOGONIC CENTER
+
+Trilinears    csc(A - π/3) : csc(B - π/3) : csc(C - π/3)
+                        = sec(A + π/6) : sec(B + π/6) : sec(C + π/6)
+Barycentrics    f(a,b,c) : f(b,c,a) : f(c,a,b), where
+                        f(a,b,c) = a^4 - 2(b^2 - c^2 )^2 + a^2 (b^2 + c^2 - 4*sqrt(3)*Area(ABC))
+Barycentrics    (SA - Sqrt[3] S) (SB + SC) + 4 SB SC : :
+Tripolars    1/(a^4+a^2 b^2-2 b^4+a^2 c^2+4 b^2 c^2-2 c^4-2 Sqrt[3] a^2 S) : :
+
+X(14) lies on these lines: {2, 15}, {3, 18}, {4, 62}, {5, 17}, {6, 13}, {16, 30}
+
+------------------------------------------------------------------------
+
+      X(15) = 1st ISODYNAMIC POINT
+
+Trilinears    sin(A + π/3) : sin(B + π/3) : sin(C + π/3)
+Trilinears    cos(A - π/6) : cos(B - π/6) : cos(C - π/6)
+Trilinears    3 cos A + sqrt(3) sin A : :
+Barycentrics    a sin(A + π/3) : b sin(B + π/3) : c sin(C + π/3)
+Barycentrics    (SB + SC)/((SA + Sqrt[3] S) (SB + SC) + 4 SB SC) : :
+Barycentrics    (S + Sqrt[3] SA) (SB + SC) : :
+Barycentrics    a^2*(Sqrt[3]*(a^2 - b^2 - c^2) - 2*S) : :
+Tripolars    b c : :
+
+X(15) lies on these lines: {2, 14}, {3, 6}, {4, 17}, {13, 30}
+
+------------------------------------------------------------------------
+
+      X(16) = 2nd ISODYNAMIC POINT
+
+Trilinears    sin(A- π/3) : sin(B - π/3) : sin(C - π/3)
+Trilinears    cos(A + π/6) : cos(B + π/6) : cos(C + π/6)
+Trilinears    3 cos A - sqrt(3) sin A : :
+Barycentrics    a sin(A - π/3) : b sin(B - π/3) : c sin(C- π/3)
+Barycentrics    (SB + SC)/((SA - Sqrt[3] S) (SB + SC) + 4 SB SC) : :
+Barycentrics    (S - Sqrt[3] SA) (SB + SC) : :
+Barycentrics    a^2*(Sqrt[3]*(a^2 - b^2 - c^2) + 2*S) : :
+Tripolars    b c : :
+
+X(16) lies on these lines: {2, 13}, {3, 6}, {4, 18}, {14, 30}
+
+------------------------------------------------------------------------
+
+      X(17) = 1st NAPOLEON POINT
+
+Trilinears    csc(A + π/6) : csc(B + π/6) : csc(C + π/6)
+Trilinears    sec(A - π/3) : sec(B - π/3) : sec(C - π/3)
+Barycentrics    a csc(A + π/6) : b csc(B + π/6) : c csc(C + π/6)
+Tripolars    (a^2-b^2-c^2-2 Sqrt[3] S) Sqrt[(a^2-3 b^2-3 c^2-2 Sqrt[3] S)] : :
+
+X(17) lies on these lines: {2, 62}, {3, 13}, {4, 15}, {5, 14}, {6, 18}
+
+------------------------------------------------------------------------
+
+      X(18) = 2nd NAPOLEON POINT
+
+Trilinears    csc(A - π/6) : csc(B - π/6) : csc(C - π/6)
+Trilinears    sec(A + π/3) : sec(B + π/3) : sec(C + π/3)
+Barycentrics    a csc(A - π/6) : b csc(B - π/6) : c csc(C - π/6)
+Tripolars    (a^2-b^2-c^2+2 Sqrt[3] S) Sqrt[(a^2-3 b^2-3 c^2+2 Sqrt[3] S)] : :
+
+X(18) lies on these lines: {2, 61}, {3, 14}, {4, 16}, {5, 13}, {6, 17}
+
+------------------------------------------------------------------------
+
+      X(19) = CLAWSON POINT
+
+Trilinears    tan A : tan B : tan C
+Trilinears    sin 2B + sin 2C - sin 2A : :
+Trilinears    1/(b^2 + c^2 - a^2 ) : :
+Trilinears    a^2 - S^2 + S_A : :
+Trilinears    SB*SC : :
+Barycentrics    a*(a^2 + b^2 - c^2)*(a^2 - b^2 + c^2) : :
+Barycentrics    a tan A : b tan B : c tan C
+Tripolars    (-a^2+b^2+c^2) Sqrt[b c (a^6-a^4 b^2-a^2 b^4+b^6-2 a^4 b c-2 b^5 c-a^4 c^2+2 a^2 b^2 c^2-b^4 c^2+4 b^3 c^3-a^2 c^4-b^2 c^4-2 b c^5+c^6)] : :
+
+X(19) lies on these lines: {1, 28}, {4, 9}, {6, 34}, {25, 33}, {27, 63}
+------------------------------------------------------------------------
+
+      X(20) = DE LONGCHAMPS POINT
+
+Trilinears    cos A - cos B cos C : cos B - cos C cos A : cos C - cos A cos B
+Trilinears    sec A - sec B sec C : sec B - sec C sec A : sec C - sec A sec B
+Trilinears    2 cos A - sin B sin C : 2 cos B - sin C sin A : 2 cos C - sin A sin B
+Trilinears    (csc A)(tan B + tan C - tan A) : :
+Barycentrics    tan B + tan C - tan A : tan C + tan A - tan B : tan A + tan B - tan C
+Barycentrics    [-3a^4 + 2a^2 (b^2 + c^2 ) + (b^2 - c^2 )^2 ] : :
+Barycentrics    S^2 - 2 SB SC : :
+Tripolars    Sqrt[a^6-3 a^2 b^4+2 b^6+6 a^2 b^2 c^2-2 b^4 c^2-3 a^2 c^4-2 b^2 c^4+2 c^6] : :
+
+X(20) lies on these lines: {1, 7}, {2, 3}, {8, 40}, {64, 69}, {68, 74}
+
+------------------------------------------------------------------------
+
+      X(21) = SCHIFFLER POINT
+
+Trilinears    1/(cos B + cos C) : 1/(cos C + cos A) : 1/(cos A + cos B)
+                        = f(a,b,c) : f(b,c,a) : f(c,a,b), where f(a,b,c) = (b + c - a)/(b + c)
+Barycentrics    a/(cos B + cos C) : b/(cos C + cos A) : c/(cos A + cos B)
+
+X(21) lies on these lines: {1, 31}, {2, 3}, {7, 56}, {8, 55}, {9, 41}, {10, 35}, {36, 79}
+
+------------------------------------------------------------------------
+
+      X(22) = EXETER POINT
+
+Trilinears    a(b^4 + c^4 - a^4 ) : b(c^4 + a^4 - b^4 ) : c(a^4 + b^4 - c^4 )
+Barycentrics    a^2 (b^4 + c^4 - a^4 ) : b^2 (c^4 + a^4 - b^4 ) : c^2 (a^4 + b^4 - c^4 )
+Barycentrics    sin 2A - tan ω : sin 2B - tan ω : : (M. Iliev, 5/13/07)
+Barycentrics    tan B + tan C - tan A + tan ω : : (R. Hutson, 10/13/15)
+
+X(22) lies on these lines: {2, 3}
+
+------------------------------------------------------------------------
+
+      X(23) = FAR-OUT POINT
+
+Trilinears    a[b^4 + c^4 - a^4 - b^2 c^2 ] : :
+Barycentrics    2 sin 2A - 3 tan ω : 2 sin 2B - 3 tan ω : 2 sin 2C - 3 tan ω
+Tripolars    Sqrt[2(b^2 + c^2) - a^2] : :
+
+X(23) lies on these lines: {2, 3}, {94, 98}
+
+------------------------------------------------------------------------
+
+      X(24) = PERSPECTOR OF ABC AND ORTHIC-OF-ORTHIC TRIANGLE
+
+Trilinears    sec A cos 2A : sec B cos 2B : sec C cos 2C
+Tllrilinears    sec A - 2 cos A : sec B - 2 cos B : sec C - 2 cos C
+Barycentrics    tan A cos 2A : tan B cos 2B : tan C cos 2C
+Barycentrics    tan A - sin 2A : tan B - sin 2B : tan C - sin 2C
+Barycentrics    a(sec A - 2 cos A) : :
+Barycentrics    a^2 (a^4 + b^4 + c^4 - 2 a^2 b^2 - 2 a^2 c^2)/(a^2 - b^2 - c^2) : :
+
+X(24) lies on these lines: {2, 3}, {6, 54}, {33, 35}, {34, 36}, {64, 74}
+
+------------------------------------------------------------------------
+
+      X(25) = HOMOTHETIC CENTER OF ORTHIC AND TANGENTIAL TRIANGLES
+
+Trilinears    sin A tan A : :
+Trilinears    a/(b^2 + c^2 - a^2 ) : :
+Trilinears    cos A - sec A : :
+Barycentrics    tan A - tan ω : :
+Barycentrics    sec A sin(A - ω) : :
+
+X(25) lies on these lines: {2, 3}, {6, 51}, {19, 33}, {34, 56}, {41, 42}
+
+------------------------------------------------------------------------
+
+      X(26) = CIRCUMCENTER OF THE TANGENTIAL TRIANGLE
+
+Trilinears    a[b^2 cos 2B + c^2 cos 2C - a^2 cos 2A] : :
+Trilinears    (J^2 - 3) cos A + 4 cos B cos C : : , where J is as at X(1113)
+Barycentrics    a^2 (b^2 cos 2B + c^2 cos 2C - a^2 cos 2A) : :
+Barycentrics    a^2 (a^8 - 2 a^6 (b^2 + c^2) + 2 a^2 (b^6 + c^6) - (b^2 - c^2)^2 (b^4 + c^4)) : :
+
+X(26) lies on these lines: {2, 3}
+
+------------------------------------------------------------------------
+
+      X(27) = CEVAPOINT OF ORTHOCENTER AND CLAWSON CENTER
+
+Trilinears    (sec A)/(b + c) : (sec B)/(c + a) : (sec C)/(a + b)
+Barycentrics    (tan A)/(b + c) : (tan B)/(c + a) : (tan C)/(a + b)
+
+X(27) lies on these lines: {2, 3}, {7, 81}, {19, 63}
+
+------------------------------------------------------------------------
+
+      X(28) = CEVAPOINT OF X(19) AND X(25)
+
+Trilinears    (tan A)/(b + c) : (tan B)/(c + a) : (tan C)/(a + b)
+Barycentrics    (sin A tan A)/(b + c) : (sin B tan B)/(c + a) : (sin C tan C)/(a + b)
+
+X(28) lies on these lines: {1, 19}, {2, 3}, {34, 57}, {60, 81}
+
+------------------------------------------------------------------------
+
+      X(29) = CEVAPOINT OF INCENTER AND ORTHOCENTER
+
+Trilinears    (sec A)/(cos B + cos C) : (sec B)/(cos C + cos A) : (sec C)/(cos A + cos B)
+Barycentrics    (tan A)/(cos B + cos C) : (tan B)/(cos C + cos A) : (tan C)/(cos A + cos B)
+Barycentrics    (a - b - c)/((b + c) (a^2 - b^2 - c^2)) : :
+
+X(29) lies on these lines: {1, 92}, {2, 3}, {33, 78}, {34, 77}
+
+------------------------------------------------------------------------
+
+      X(30) = EULER INFINITY POINT
+
+Trilinears    cos A - 2 cos B cos C : cos B - 2 cos C cos A : cos C - 2 cos A cosB
+Trilinears    bc[2a^4 - (b^2 - c^2 )^2 - a^2 (b^2 + c^2 )] : :
+Trilinears    2 sec A - sec B sec C : :
+Trilinears    sin B sin C - 3 cos B cos C : :
+Barycentrics    g(a,b,c) : g(b,c,a) : g(c,a,b), where g(a,b,c) = 2a^4 - (b^2 - c^2 )^2 - a^2 (b^2 + c^2 )
+Barycentrics    S^2 - 3 SB SC : :
+
+X(30) lies on these
+(parallel) lines: {1, 79}, {2, 3}, {11, 36}, {12, 35}, {13, 15}, {14, 16}, {64, 68}
+
+------------------------------------------------------------------------
+
+      X(31) = 2nd POWER POINT
+
+Trilinears    a^2 : b^2 : c^2
+Trilinears    1 - cos 2A : 1 - cos 2B : 1 - cos 2C
+Trilinears    cot B + cot C : :
+Trilinears    S_B + S_C : :
+Trilinears    d(a,b,c) : : , where d(a,b,c) = distance between A and de Longchamps line
+Barycentrics    a^3 : b^3 : c^3
+
+X(31) lies on these lines: {1, 21}, {6, 42}, {32, 41}, {43, 100}, {75, 82}
+
+------------------------------------------------------------------------
+
+      X(32) = 3rd POWER POINT
+
+Trilinears    a^3 : b^3 : c^3
+Trilinears    sin(A - ω) : sin(B - ω) : sin(C - ω)
+Trilinears    sin A + sin(A - 2ω) : sin B + sin(B - 2ω) : sin C + sin(C - 2ω)
+Trilinears    cos A - cos(A - 2ω) : cos B - cos(B - 2ω) : cos C - cos(C -2ω)
+Trilinears    cos A - sin A cot ω : :
+Trilinears    sin A - cos A tan ω : :
+Trilinears    a - 2R cos A tan ω : :
+Barycentrics    a^4 : b^4 : c^4
+
+X(32) lies on these lines: {2, 83}, {3, 6}, {4, 98}, {31, 41}
+
+------------------------------------------------------------------------
+
+      X(33) = PERSPECTOR OF THE ORTHIC AND INTANGENTS TRIANGLES
+
+Trilinears    1 + sec A : 1 + sec B : 1 + sec C
+Trilinears    tan A cot(A/2) : tan B cot(B/2) : tan C cot(C/2)
+Trilinears    (b + c - a)/(b^2 + c^2 - a^2 ) : :
+Trilinears    sec A cos^2 (A/2) : :
+Barycentrics    sin A + tan A : sin B + tan B : sin C + tan C
+Barycentrics    tan A cos^2 (A/2) : :
+
+X(33) lies on these lines: {1, 4}, {19, 25}, {24, 35}, {29, 78}, {47, 90}, {64, 65}
+
+------------------------------------------------------------------------
+
+      X(34) = X(4)-BETH CONJUGATE OF X(4)
+
+Trilinears    1 - sec A : 1 - sec B : 1 - sec C
+Trilinears    tan A tan(A/2) : tan B tan(B/2) : tan C tan(C/2)
+Trilinears    1/[(b + c - a)(b^2 + c^2 - a^2 )] : :
+Trilinears    sec A sin^2 (A/2)
+Barycentrics    sin A - tan A : sin B - tan B : sin C - tan C
+Barycentrics    tan A sin^2 (A/2) : :
+
+X(34) lies on these lines: {1, 4}, {6, 19}, {24, 36}, {25, 56}, {28, 57}, {29, 77}, {46, 47}
+
+------------------------------------------------------------------------
+
+      X(35) = {X(1),X(3)}-HARMONIC CONJUGATE OF X(36)
+
+Trilinears    1 + 2 cos A : 1 + 2 cos B : 1 + 2 cos C
+Trilinears    a(b^2 + c^2 - a^2 + bc) : :
+Trilinears    sin(3A/2) csc(A/2) : :
+Barycentrics    sin A + sin 2A : :
+Barycentrics    a^2 (b^2 + c^2 - a^2 + bc) : :
+
+X(35) lies on these lines: {1, 3}, {9, 90}, {10, 21}, {12, 30}, {24, 33}, {42, 58}, {73, 74}
+
+------------------------------------------------------------------------
+
+      X(36) = INVERSE-IN-CIRCUMCIRCLE OF INCENTER
+
+Trilinears    1 - 2 cos A : 1 - 2 cos B : 1 - 2 cos C
+Trilinears    a(b^2 + c^2 - a^2 - bc)
+Trilinears    sec(A/2) cos(3A/2) : :
+Barycentrics    sin A - sin 2A : :
+Barycentrics    a^2 (b^2 + c^2 - a^2 - bc) : :
+Tripolars    Sqrt[b c (b + c - a)] : :
+Tripolars    sec A' : : , where A'B'C' is the excentral triangle
+
+X(36) lies on these lines: {1, 3}, {11, 30}, {21, 79}, {24, 34}, {54, 73}, {58, 60}, {84, 90}
+
+------------------------------------------------------------------------
+
+      X(37) = CROSSPOINT OF INCENTER AND CENTROID
+
+Trilinears    b + c : c + a : a + b
+Trilinears    ar - S : br - S : cr - S
+Trilinears    semi-major axis of A-Soddy ellipse : :
+Barycentrics    a(b + c) : b(c + a) : c(a + b)
+
+X(37) lies on these lines: {1, 6}, {2, 75}, {19, 25}, {65, 71}
+
+------------------------------------------------------------------------
+
+      X(38) = CROSSPOINT OF X(1) AND X(75)
+
+Trilinears    b^2 + c^2 : :
+Trilinears    csc A sin(A + ω) : csc B sin(B + ω) : csc C sin(C + ω)
+Trilinears    S_A + S_ω : :
+Barycentrics    a(b^2 + c^2 ) : :
+Barycentrics    sin(A + ω) : sin(B + ω) : sin(C + ω)
+
+X(38) lies on these lines: {1, 21}
+
+------------------------------------------------------------------------
+
+      X(39) = BROCARD MIDPOINT
+
+Trilinears    a(b^2 + c^2 ) : b(c^2 + a^2 ) : c(a^2 + b^2 )
+Trilinears    sin(A + ω) : sin(B + ω) : sin(C + ω)
+Trilinears    sin A + sin(A + 2ω) : sin B + sin(B + 2ω) : sin C + sin(C + 2ω)
+Trilinears    cos A - cos(A + 2ω) : cos B - cos(B + 2ω) : cos C - cos(C + 2ω)
+Trilinears    sin A + cos A tan ω : :
+Trilinears    cos A + sin A cot ω : :
+Trilinears    a + 2R cos A tan ω : :
+Barycentrics    a^2 (b^2 + c^2 ) : b^2 (c^2 + a^2 ) : c^2 (a^2 + b^2 )
+
+X(39) lies on the bicevian conic of X(2) and X(99) and on these lines: {2, 76}, {3, 6}, {83, 99}
+
+------------------------------------------------------------------------
+
+      X(40) = BEVAN POINT
+
+Trilinears    cos B + cos C - cos A - 1 : :
+Trilinears    b/(c + a - b) + c/(a + b - c) - a/(b + c -a) : :
+Trilinears    sin^2 (B/2) + sin^2 (C/2) - sin^2 (A/2) : :
+Trilinears    a^3 + a^2(b + c) - a(b + c)^2 - (b + c)(b - c)^2 : :
+Trilinears    b(tan B/2) + c(tan C/2) - a(tan A/2) : :
+Trilinears    (r/R) - 2 cos A : :
+
+X(40) lies on these lines: {1, 3}, {4, 9}, {8, 20}, {64, 72}, {78, 100}, {80, 90}
+
+------------------------------------------------------------------------
+
+      X(41) = X(6)-CEVA CONJUGATE OF X(31)
+
+Trilinears    a^2 (b + c - a) : b^2 (c + a - b) : c^2 (a + b - c)
+Trilinears    a^2 cot(A/2) : b^2 cot(B/2) : c^2 cot(C/2)
+Trilinears    a^2 (a - s) : b^2 (b - s) : c^2 (c - s)
+Trilinears    a tan A' : : , where A'B'C' is the excentral triangle
+Barycentrics    a^3 (b + c - a) : b^3 (c + a - b) : c^3 (a + b - c)
+
+X(41) lies on these lines: {6, 48}, {9, 21}, {25, 42}, {31, 32}
+
+------------------------------------------------------------------------
+
+      X(42) = CROSSPOINT OF INCENTER AND SYMMEDIAN POINT
+
+Trilinears    a(b + c) : b(c + a) : c(a + b)
+Trilinears    (1 + cos A)(cos B + cos C) : (1 + cos B)(cos C + cos A) : (1 + cos C)(cos A + cos B)
+Trilinears    a(ar - S) : b(br - S): c(cr - S)
+Trilinears    csc B + csc C : :
+Barycentrics    a^2 (b + c) : b^2 (c + a) : c^2 (a + b)
+
+X(42) lies on these lines: {1, 2}, {6, 31}, {25, 41}, {35, 58}, {65, 73}, {81, 100}
+
+------------------------------------------------------------------------
+
+      X(43) = X(6)-CEVA CONJUGATE OF X(1)
+
+Trilinears    ab + ac - bc : bc + ba - ca : ca + cb - ab
+Trilinears    csc B + csc C - csc A : csc C + csc A - csc B : csc A + csc B - csc C
+Barycentrics    a(ab + ac - bc) : b(bc + ba - ca) : c(ca + cb - ab)
+
+X(43) lies on these lines: {1, 2}, {6, 87}, {31, 100}
+
+------------------------------------------------------------------------
+
+      X(44) = X(6)-LINE CONJUGATE OF X(1)
+
+Trilinears    b + c - 2a : c + a - 2b : a + b - 2c
+Barycentrics    a(b + c - 2a) : b(c + a - 2b) : c(a + b - 2c)
+
+X(44) lies on these lines: {1, 6}, {2, 89}
+
+------------------------------------------------------------------------
+
+      X(45) = X(9)-BETH CONJUGATE OF X(1)
+
+Trilinears    2b + 2c - a : 2c + 2a - b : 2a + 2b - c
+Barycentrics    a(2b + 2c - a) : b(2c + 2a - b) : c(2a + 2b - c)
+
+X(45) lies on these lines: {1, 6}, {2, 88}
+
+------------------------------------------------------------------------
+
+      X(46) = X(4)-CEVA CONJUGATE OF X(1)
+
+Trilinears    cos B + cos C - cos A : :
+Trilinears    a^3 + a^2(b + c) - a(b^2 + c^2) - (b - c)^2(b + c) : :
+Trilinears    r_a - R : : , where r_a , r_b , r_c are the exradii
+Barycentrics    a(cos B + cos C - cos A) : :
+
+X(46) lies on these lines: {1, 3}, {4, 90}, {9, 79}, {10, 63}, {34, 47}, {80, 84}
+
+------------------------------------------------------------------------
+
+      X(47) = X(110)-BETH CONJUGATE OF X(34)
+
+Trilinears    cos 2A : cos 2B : cos 2C = f(a,b,c) : f(b,c,a) : f(c,a,b), where
+                        f(a,b,c) = a^2 (a^4 + b^4 + c^4 - 2a^2 b^2 - 2a^2 c^2 )
+Trilinears    a^2 - 2R^2 : b^2 - 2R^2 : c^2 - 2R^2
+Barycentrics    a cos 2A : b cos 2B : c cos 2C
+Trilinears    tan A cot 2A : :
+Trilinears    cos^2 A - sin^2 A : :
+Trilinears    1 - 2 sin^2 A : :
+Trilinears    1 - 2 cos^2 A : :
+
+X(47) lies on these lines: {1, 21}, {33, 90}, {34, 46}, {91, 92}
+
+------------------------------------------------------------------------
+
+      X(48) = CROSSPOINT OF X(1) AND X(63)
+
+Trilinears    tan B + tan C : :
+Trilinears    a^2 (b^2 + c^2 - a^2 ) ::
+Trilinears    S_B S_C - S^2 : S_C S_A - S^2 : S_A S_B - S^2
+Trilinears    1 - cot B cot C : :
+Trilinears    sin 2A : :
+
+X(48) lies on these lines: {1, 19}, {3, 71}, {6, 41}
+
+------------------------------------------------------------------------
+
+      X(49) = CENTER OF SINE-TRIPLE-ANGLE CIRCLE
+
+Trilinears    cos 3A : cos 3B : cos 3C
+Barycentrics    sin A cos 3A : sin B cos 3B : sin C cos 3C
+Barycentrics    a^4 (a^2 - b^2 - c^2) (a^4 + b^4 + c^4 - 2 a^2 b^2 - 2 a^2 c^2 - b^2 c^2) : :
+
+X(49) lies on these lines: {5, 54}, {93, 94}
+
+------------------------------------------------------------------------
+
+      X(50) = X(74)-CEVA CONJUGATE OF X(184)
+
+Trilinears    sin 3A : :
+Trilinears    cos A sin 2A + sin A cos 2A : :
+Trilinears    sin A + cos A cot D/2 : : , where cot D/2 = (4*area)/(6R^2 - a^2 - b^2 - c^2 ), where R = abc/(4*area)
+Trilinears    a(1 - 4 cos^2 A) : b(1 - 4 cos^2 B) : c(1 - 4 cos^2 C)
+Trilinears    a(1 + 2 cos 2A) : b(1 + 2 cos 2B) : c(1 + 2 cos 2C)
+Barycentrics    sin A sin 3A : sin B sin 3B : sin C sin 3C
+Barycentrics    a^4 ((a^2 - b^2 - c^2)^2 - b^2 c^2) : :
+
+X(50) lies on these lines: {3, 6}
+
+------------------------------------------------------------------------
+
+      X(51) = CENTROID OF ORTHIC TRIANGLE
+
+Trilinears    a^2 cos(B - C) : :
+Trilinears    a[a^2 (b^2 + c^2 ) - (b^2 - c^2 )^2 ] : :
+Trilinears    sin A (sin 2B + sin 2C) : :
+Trilinears    sec A (csc 2B + csc 2C) : :
+Barycentrics    a^3 cos(B - C) : b^3 cos(C - A) : c^3 cos(A - B)
+
+X(51) lies on these lines: {5, 52}, {6, 25}
+
+------------------------------------------------------------------------
+
+      X(52) = ORTHOCENTER OF ORTHIC TRIANGLE
+
+Trilinears    cos 2A cos(B - C) : cos 2B cos(C - A) : cos 2C cos(A - B)
+Trilinears    sec A (sec 2B + sec 2C) : :
+Trilinears    cos(A - 2B) + cos(A - 2C) : :
+Barycentrics    tan A (sec 2B + sec 2C) : tan B (sec 2C + sec 2A) : tan C (sec 2A + sec 2B)
+Barycentrics    a^2(a^4 + b^4 + c^4 - 2a^2b^2 - 2a^2c^2)[a^2(b^2 + c^2) - (b^2 - c^2)^2] : :
+
+X(52) lies on these lines: {3, 6}, {4, 68}, {5, 51}
+
+------------------------------------------------------------------------
+
+      X(53) = SYMMEDIAN POINT OF ORTHIC TRIANGLE
+
+Trilinears    tan A cos(B - C) : tan B cos(C - A) : tan C cos(A - B)
+Barycentrics    a tan A cos(B - C) : b tan B cos(C - A) : c tan C cos(A - B)
+Barycentrics    (a^2 (b^2 + c^2) - (b^2 - c^2)^2)/(a^2 - b^2 - c^2) : :
+
+X(53) lies on these lines: {4, 6}
+
+------------------------------------------------------------------------
+
+      X(54) = KOSNITA POINT
+
+Trilinears    sec(B - C) : sec(C - A) : sec(A - B)
+Trilinears    a/(b cos B + c cos C) : :
+Barycentrics    sin A sec(B - C) : sin B sec(C - A) : sin C sec(A - B)
+Barycentrics    a^2/(S^2 + SB SC) : :
+Barycentrics    a^2/(b^4 + c^4 - a^2b^2 - a^2c^2 - 2b^2c^2) : :
+Barycentrics    a^2*(a^4 - 2*a^2*b^2 + b^4 - a^2*c^2 - b^2*c^2)*(a^4 - a^2*b^2 - 2*a^2*c^2 - b^2*c^2 + c^4) : :
+
+X(54) lies on these lines: {2, 68}, {3, 97}, {5, 49}, {6, 24}, {36, 73}, {69, 95}
+
+------------------------------------------------------------------------
+
+      X(55) = INSIMILICENTER(CIRCUMCIRCLE, INCIRCLE)
+
+Trilinears    a(b + c - a) : b(c + a - b) : c(a + b - c)
+Trilinears    1 + cos A : 1 + cos B : 1 + cos C
+Trilinears    cos^2 (A/2) : cos^2 (B/2) : cos^2 (B/2)
+Trilinears    tan(B/2) + tan(C/2) : tan(C/2) + tan(A/2) : tan(A/2) + tan(B/2)
+Trilinears    a(a - s) : b(b - s) : c(c - s)
+Trilinears    a(cot A/2) : :
+Trilinears    a^2 /(1 - cos A) : :
+Trilinears    a(2ar - S) : :
+Barycentrics    a^2 (b + c - a) : b^2 (c + a - b) : c^2 (a + b - c) : :
+Barycentrics    area(A'BC) : : , where A'B'C' = 1st circumperp triangle
+
+X(55) lies on these lines: {1, 3}, {2, 11}, {4, 12}, {6, 31}  8,21, {19, 25}, {64, 73}
+
+------------------------------------------------------------------------
+
+      X(56) = EXSIMILICENTER(CIRCUMCIRCLE, INCIRCLE)
+
+Trilinears    a/(b + c - a) : b/(c + a - b) : c/(a + b - c)
+Trilinears    1 - cos A : 1 - cos B : 1 - cos C
+Trilinears    sin^2 (A/2) : sin^2 (B/2) : sin^2 (C/2)
+Trilinears    a(tan A/2) : :
+Trilinears    Ra - r : Rb - r : Rc - r, where Ra, Rb, Rc are the exradii
+Trilinears    a*Ra : b*Rb : c*Rc, where Ra, Rb, Rc are the exradii
+Trilinears    a cos A - (c + a) cos B - (a + b) cos C : :
+Barycentrics    a^2 /(b + c - a) : b^2 /(c + a - b) : c^2 /(a + b - c)
+Barycentrics    area(A'BC) : : , where A'B'C' = 2nd circumperp triangle
+
+X(56) lies on these lines: {1, 3}, {2, 12}, {4, 11}, {6, 41}, {7, 21}  25,34
+
+------------------------------------------------------------------------
+
+      X(57) = ISOGONAL CONJUGATE OF X(9)
+
+Trilinears    1/(b + c - a) : 1/(c + a - b) : 1/(a + b - c)
+Trilinears    tan(A/2) : tan(B/2) : tan(C/2)
+Trilinears    1 + cos B + cos C - cos A
+Trilinears    1 + sin(A/2)csc(B/2)csc(C/2) : :
+Trilinears    cos^2 (B/2) + cos^2 (C/2) - cos^2 (A/2) ::
+Trilinears    S_A - bc : S_B - ca : S_C - ab : :
+Trilinears    csc A - cot A : :
+Trilinears    (1 - cos A) csc A : :
+Trilinears    b(cot B/2) + c(cot C/2) - a(cot A/2) : :
+Trilinears    cot A' : : , where A'B'C' is the excentral triangle
+Trilinears    |AA'|/|AX(1)| : |BB'|/|BX(1)| : |CC'|/|CX(1)|, where A'B'C' is the excentral triangle
+Trilinears    Ra : Rb : Rc, where Ra, Rb, Rc are the exradii
+Barycentrics    Ra - r : Rb - r : Rc - r, where Ra, Rb, Rc are the exradii
+Barycentrics    a/(b + c - a) : b/(c + a - b) : c/(a + b - c)
+Barycentrics    1 - cos A : 1 - cos B : 1 - cos C
+Barycentrics    area(A'BC) : : , where A'B'C' = excentral triangle
+
+X(57) lies on these lines: {1, 3}, {2, 7}, {4, 84}, {28, 34}, {77, 81}, {79, 90}
+
+------------------------------------------------------------------------
+
+      X(58) = ISOGONAL CONJUGATE OF X(10)
+
+Trilinears    a/(b + c) : b/(c + a) : c/(a + b)
+Trilinears    (1 - cos A)/(cos B + cos C) : :
+Trilinears    sa^2 + SR : sb^2 + SR : sc^2 + SR
+Trilinears    r cos A - s sin A : : , where s = semiperimeter and r = inradius
+Trilinears    sin(A - U) : : , U as at X(572) and X(573)
+Trilinears    (R/r) - 1/(cos B + cos C) : :
+Trilinears    (r/R) - cos 2A + 1 : :
+Trilinears    eccentricity of A-Soddy ellipse : :
+Barycentrics    a^2 /(b + c) : b^2 /(c + a) : c^2 /(a + b)
+
+X(58) lies on these lines: {1, 21}, {3, 6}, {28, 34}, {35, 42}, {36, 60}
+
+------------------------------------------------------------------------
+
+      X(59) = ISOGONAL CONJUGATE OF X(11)
+
+Trilinears    1/[1 - cos(B - C)] : 1/[1 - cos(C - A)] : 1/[1 - cos(A - B)]
+Trilinears    csc^2 (B/2 - C/2) : :
+Barycentrics    a/[1 - cos(B - C)] : b/[1 - cos(C - A)] : c/[1 - cos(A - B)]
+
+X(59) lies on these lines:
+
+------------------------------------------------------------------------
+
+      X(60) = ISOGONAL CONJUGATE OF X(12)
+
+Trilinears    1/[1 + cos(B - C)] : 1/[1 + cos(C - A)] : 1/[1 + cos(A - B)]
+Trilinears    sec^2 (B/2 - C/2) : :
+Barycentrics    a/[1 + cos(B - C)] : b/[1 + cos(C - A)] : c/[1+ cos(A - B)]
+
+X(60) lies on these lines: {28, 81}, {36, 58}
+
+------------------------------------------------------------------------
+
+      X(61) = ISOGONAL CONJUGATE OF X(17)
+
+Trilinears    sin(A + π/6) : sin(B + π/6) : sin(C + π/6)
+Trilinears    cos(A - π/3) : cos(B - π/3) : cos(C - π/3)
+Trilinears    cos A + sqrt(3) sin A : :
+Barycentrics    sin A sin(A + π/6) : sin B sin(B + π/6) : sin C sin(C + π/6)
+
+X(61) lies on these lines: {2, 18}, {3, 6}, {4, 13}, {5, 14}
+
+------------------------------------------------------------------------
+
+      X(62) = ISOGONAL CONJUGATE OF X(18)
+
+Trilinears    sin(A - π/6) : sin(B - π/6) : sin(C - π/6)
+Trilinears    cos(A + π/3) : cos(B + π/3) : cos(C + π/3)
+Trilinears    cos A - sqrt(3) sin A : :
+Barycentrics    sin A sin(A - π/6) : sin B sin(B - π/6) : sin C sin(C - π/6)
+
+X(62) lies on these lines: {2, 17}, {3, 6}, {4, 14}, {5, 13}
+
+------------------------------------------------------------------------
+
+      X(63) = ISOGONAL CONJUGATE OF X(19)
+
+Trilinears    cot A : cot B : cot C
+Trilinears    b^2 + c^2 - a^2 : c^2 + a^2 - b^2 : a^2 + b^2 - c^2
+Trilinears    S_A : S_B : S_C
+Trilinears    csc A - tan(A/2) : :
+Trilinears    csc A - cot(A/2) : :
+Trilinears    tan(A/2) - cot(A/2) : :
+Trilinears    d(a,b,c) : : , where d(a,b,c) = directed distance from A to the orthic axis
+Trilinears    2 csc 2A - tan A : :
+Barycentrics    cos A : cos B : cos C
+
+X(63) lies on these lines: {1, 21}, {2, 7}, {3, 72}, {8, 20}, {10, 46}, {19, 27}, {69, 71}
+
+------------------------------------------------------------------------
+
+      X(64) = ISOGONAL CONJUGATE OF X(20)
+
+Trilinears    1/(cos A - cos B cos C) : 1/(cos B - cos C cos A) : 1/(cos C - cos A cos B)
+Barycentrics    a/(cos A - cos B cos C) : b/(cos B - cos C cos A) : c/(cos C - cos A cos B)
+Barycentrics    a^2/[3a^4 - 2a^2(b^2 + c^2) - (b^2 - c^2)^2] : :
+
+X(64) lies on these lines: {20, 69}, {24, 74}, {30, 68}, {33, 65}, {40, 72}, {55, 73}
+
+------------------------------------------------------------------------
+
+      X(65) = ORTHOCENTER OF THE INTOUCH TRIANGLE
+
+Trilinears    cos B + cos C : cos C + cos A : cos A + cos B
+Trilinears    (b + c)/(b + c - a) : (c + a)/(c + a - b) : (a + b)/(a + b - c)
+Trilinears    sin(A/2) cos(B/2 - C/2) : sin(B/2) cos(C/2 - A/2) : sin(C/2) cos(A/2 - B/2)
+Trilinears    Ra + r : Rb + r : Rc + r, where Ra, Rb, Rc are the exradii
+Barycentrics    a(b + c)/(b + c - a) : b(c + a)/(c + a - b) : c(a + b)/(a + b - c)
+
+X(65) lies on these lines: {1, 3}, {6, 19}, {7, 8}, {10, 12}, {33, 64}, {37, 71}, {42, 73}, {68, 91}, {79, 80}
+
+------------------------------------------------------------------------
+
+      X(66) = ISOGONAL CONJUGATE OF X(22)
+
+Trilinears    bc/(b^4 + c^4 - a^4 ) : :
+Barycentrics    1/(b^4 + c^4 - a^4 ) : :
+
+X(66) lies on these lines:
+
+------------------------------------------------------------------------
+
+      X(67) = ISOGONAL CONJUGATE OF X(23)
+
+Trilinears    bc/(b^4 + c^4 - a^4 - b^2 c^2 ) : :
+Barycentrics    1/(b^4 + c^4 - a^4 - b^2 c^2 ) : :
+
+X(67) lies on these lines:
+
+------------------------------------------------------------------------
+
+      X(68) = PRASOLOV POINT
+
+Trilinears    cos A sec 2A : cos B sec 2B : cos C sec 2C
+Barycentrics    tan 2A : tan 2B : tan 2C
+Barycentrics    (b^2 + c^2 - a^2)/(a^4 + b^4 + c^4 - 2a^2b^2 - 2a^2c^2) : :
+
+X(68) lies on these lines: {2, 54}, {4, 52}, {5, 6}, {20, 74}, {30, 64}, {65, 91}
+
+------------------------------------------------------------------------
+
+      X(69) = SYMMEDIAN POINT OF THE ANTICOMPLEMENTARY TRIANGLE
+
+Trilinears    (cos A)/a^2 : (cos B)/b^2 : (cos C)/c^2
+Trilinears    bc(b^2 + c^2 - a^2 ) : ca(c^2 + a^2 - b^2 ) : ab(a^2 + b^2 - c^2 )
+Trilinears    sec^2 (A/2) - csc^2 (A/2) : :
+Barycentrics    cot A : cot B : cot C
+Barycentrics    b^2 + c^2 - a^2 : c^2 + a^2 - b^2 : a^2 + b^2 - c^2
+Barycentrics    cot B + cot C - cot ω : :
+Barycentrics    cot B + cot C - cot A - cot ω : :
+Barycentrics    SA : SB : SC
+
+X(69) lies on these lines: {2, 6}, {4, 76}, {7, 8}, {20, 64}, {54, 95}, {63, 71}, {73, 77}, {74, 99}
+
+------------------------------------------------------------------------
+
+      X(70) = ISOGONAL CONJUGATE OF X(26)
+
+Trilinears    bc/[b^2 cos 2B + c^2 cos 2C - a^2 cos 2A] : :
+Barycentrics    1/(a^8 - 2 a^6 (b^2 + c^2) + 2 a^2 (b^6 + c^6) - (b^2 - c^2)^2 (b^4 + c^4)) : :
+
+X(70) lies on these lines: (none below 100)
+
+------------------------------------------------------------------------
+
+      X(71) = ISOGONAL CONJUGATE OF X(27)
+
+Trilinears    (b + c) cos A : (c + a) cos B : (a + b) cos C
+Barycentrics    (b + c) sin 2A : (c + a) sin 2B : (a + b) sin 2C
+
+X(71) lies on these lines: {3, 48}, {4, 9}, {6, 31}, {37, 65}, {63, 69}
+
+------------------------------------------------------------------------
+
+      X(72) = ISOGONAL CONJUGATE OF X(28)
+
+Trilinears    (b + c) cot A : (c + a) cot B : (a + b) cot C
+Trilinears    (b + c)(b^2 + c^2 - a^2 ) : (c + a)(c^2 + a^2 - b^2 ) : (a + b)(a^2 + b^2 - c^2 )
+Barycentrics    (b + c) cos A : (c + a) cos B : (a + b) cos C
+
+X(72) lies on these lines: {1, 6}, {3, 63}, {4, 8}, {10, 12}, {40, 64}, {74, 100}
+
+------------------------------------------------------------------------
+
+      X(73) = CROSSPOINT OF INCENTER AND CIRCUMCENTER
+
+Trilinears    sec B + sec C : sec C + sec A : sec A + sec B
+Trilinears    a(b + c)(a^2 - b^2 - c^2)/(a - b - c) : :
+Barycentrics    (cos B + cos C) sin 2A : (cos C + cos A) sin 2B : (cos A + cos B) sin 2C
+
+X(73) lies on these lines: {1, 4}, {6, 41}, {35, 74}, {36, 54}, {42, 65}, {55, 64}, {69, 77}
+
+------------------------------------------------------------------------
+
+      X(74) = ISOGONAL CONJUGATE OF EULER INFINITY POINT
+
+Trilinears    1/(cos A - 2 cos B cos C) : 1/(cos B - 2 cos C cos A) : 1/(cos C - 2 cos A cos B)
+Trilinears    1/(3 cos A - 2 sin B sin C) : 1/(3 cos B - 2 sin C sin A) : 1/(3 cos C - 2 sin A sin B)
+Trilinears    a/[2a^4 - (b^2 - c^2 )^2 - a^2 (b^2 + c^2 )] : :
+Barycentrics    a/(cos A - 2 cos B cos C) : b/(cos B - 2 cos C cos A) : c/(cos C - 2 cos A cos B)
+Barycentrics    a^2/(3 S_B S_C - S^2 ) : :
+
+X(74) lies on these lines: {20, 68}, {24, 64}, {35, 73}, {69, 99}, {72, 100}
+
+------------------------------------------------------------------------
+
+      X(75) = ISOTOMIC CONJUGATE OF INCENTER
+
+Trilinears    1/a^2 : 1/b^2 : 1/c^2
+Trilinears    1/(1 - cos 2A) : 1/(1 - cos 2B) : 1/(1 - cos 2C)
+Trilinears    S_A + S^2 : S_B + S^2 : S_C + S^2
+Trilinears    sec^2 (A/2) + csc^2 (A/2) : :
+Trilinears    d(a,b,c) : : , where d(a,b,c) = distance from A to Lemoine axis
+Trilinears    h(a,b,c) : : , where h(a,b,c) = (distance from A to antiorthic axis)^2
+Barycentrics    1/a : 1/b : 1/c
+Barycentrics    csc A : csc B : csc C
+
+X(75) lies on these lines: {1, 86}, {2, 37}, {7, 8}, {10, 76}, {19, 27}, {31, 82}
+
+------------------------------------------------------------------------
+
+      X(76) = 3rd BROCARD POINT
+
+Trilinears    1/a^3 : 1/b^3 : 1/c^3
+Trilinears    csc(A - ω) : csc(B - ω) : csc(C - ω)
+Barycentrics    1/a^2 : 1/b^2 : 1/c^2
+
+X(76) lies on these lines: {2, 39}, {3, 98}, {4, 69}, {6, 83}, {10, 75}, {95, 96}
+
+------------------------------------------------------------------------
+
+      X(77) = ISOGONAL CONJUGATE OF X(33)
+
+Trilinears    1/(1 + sec A) : 1/(1 + sec B) : 1/(1 + sec C)
+Trilinears    cos A sec^2 (A/2) : cos B sec^2 (B/2) : cos C sec^2 (C/2)
+Trilinears    (b^2 + c^2 - a^2 )/(b + c - a) : :
+Trilinears    S_A (S_A - bc) : :
+Barycentrics    a/(1 + sec A) : b/(1 + sec B) : c/(1 + sec C)
+Barycentrics    cot A (1 - cos A) : :
+
+X(77) lies on these lines: {1, 7}, {29, 34}, {57, 81}, {69, 73}
+
+------------------------------------------------------------------------
+
+      X(78) = ISOGONAL CONJUGATE OF X(34)
+
+Trilinears    1/(1 - sec A) : 1/(1 - sec B) : 1/(1 - sec C)
+Trilinears    cos A csc^2 (A/2) : :
+Trilinears    (b + c - a)(b^2 + c^2 - a^2 ) : :
+Trilinears    S_A (S_A + bc) : :
+Trilinears    (b + c - a) cot A : :
+Trilinears    cot A cot(A/2) : :
+Barycentrics    a/(1 - sec A) : b/(1 - sec B) : c/(1 - sec C)
+
+X(78) lies on these lines: {1, 2}, {3, 63}, {9, 21}, {29, 33}, {40, 100}, {69, 73}
+
+------------------------------------------------------------------------
+
+      X(79) = ISOGONAL CONJUGATE OF X(35)
+
+Trilinears    1/(1 + 2 cos A) : :
+Trilinears    bc/(b^2 + c^2 - a^2 + bc)
+Trilinears    (sin A/2)(sin 3B/2)(sin 3C/2) : :
+Trilinears    sin(A/2) csc(3A/2) : :
+Barycentrics    1/(b^2 + c^2 - a^2 + bc) : :
+Barycentrics    1/(b c + 2 SA) : :
+
+X(79) lies on these lines: {1, 30}, {9, 46}, {21, 36}, {57, 90}, {65, 80}
+
+------------------------------------------------------------------------
+
+      X(80)  REFLECTION OF INCENTER IN FEUERBACH POINT
+
+Trilinears    1/(1 - 2 cos A) : 1/(1 - 2 cos B) : 1/(1 - 2 cos C)
+Trilinears    bc/(b^2 + c^2 - a^2 - bc) : :
+Trilinears    cos(A/2) sec(3A/2) : :
+Barycentrics    1/(b^2 + c^2 - a^2 - bc) : :
+Barycentrics    1/(bc - 2 SA) : :
+
+X(80) lies on these lines: {1, 5}, {10, 21}, {40, 90}, {46, 84}, {65, 79}
+
+------------------------------------------------------------------------
+
+      X(81) = CEVAPOINT OF INCENTER AND SYMMEDIAN POINT
+
+Trilinears    1/(b + c) : 1/(c + a) : 1/(a + b)
+Barycentrics    a/(b + c) : b/(c + a) : c/(a + b)
+Barycentrics    eccentricity of A-Soddy ellipse : :
+
+X(81) lies on these lines: {1, 21}, {2, 6}, {7, 27}, {28, 60}, {42, 100}, {57, 77}
+
+------------------------------------------------------------------------
+
+      X(82) = ISOGONAL CONJUGATE OF X(38)
+
+Trilinears    1/(b^2 + c^2 ) : 1/(c^2 + a^2 ) : 1/(a^2 + b^2 )
+Trilinears    sin A csc(A + ω) : sin B csc(B + ω) : sin C csc(C + ω)
+Barycentrics    a/(b^2 + c^2 ) : b/(c^2 + a^2 ) : c/(a^2 + b^2 )
+
+X(82) lies on these lines: {10, 83}, {31, 75}
+
+------------------------------------------------------------------------
+
+      X(83) = CEVAPOINT OF CENTROID AND SYMMEDIAN POINT
+
+Trilinears    bc/(b^2 + c^2 ) : ca/(c^2 + a^2 ) : ab/(a^2 + b^2 )
+                        = csc(A + ω) : csc(B + ω) : csc(C + ω)
+Barycentrics    1/(b^2 + c^2 ) : 1/(c^2 + a^2 ) : 1/(a^2 + b^2 )
+
+X(83) lies on these lines: {2, 32}, {5, 98}, {6, 76}, {10, 82}, {39, 99}
+
+------------------------------------------------------------------------
+
+      X(84) = ISOGONAL CONJUGATE OF X(40)
+
+Trilinears    1/(cos B + cos C - cos A - 1) : :
+Trilinears    a^2[a^2 - (b - c)^2]^2 - (b - c)^2[a^2 - (b + c)^2]^2 : :
+
+X(84) lies on the Darboux cubic, the circumellipse with center X(9), and
+these lines: {3, 9}, {4, 57}, {8, 20}, {36, 90}, {46, 80}
+
+------------------------------------------------------------------------
+
+      X(85) = ISOTOMIC CONJUGATE OF X(9)
+
+Trilinears    b^2 c^2 /(b + c - a) : c^2 a^2 /(c + a - b) : a^2 b^2 / (a + b - c)
+                        = tan(A/2) csc^2 A : tan(B/2) csc^2 B : tan(C/2) csc^2 C
+Barycentrics    bc/(b + c - a) : ca/(c + a - b) : ab/(a + b - c)
+Barycentrics    cot A' : : , where A'B'C' is the excentral triangle
+
+X(85) lies on these lines: {7, 8}, {29, 34}
+
+------------------------------------------------------------------------
+
+      X(86) = CEVAPOINT OF INCENTER AND CENTROID
+
+Trilinears    bc/(b + c) : ca/(c + a) : ab/(a + b)
+Barycentrics    1/(b + c) : 1/(c + a) : 1/(a + b)
+
+X(86) lies on these lines: {1, 75}, {2, 6}, {7, 21}, {29, 34}
+
+------------------------------------------------------------------------
+
+      X(87) = X(2)-CROSS CONJUGATE OF X(1)
+
+Trilinears    1/(ab + ac - bc) : 1/(bc + ba - ca) : 1/(ca + cb - ab)
+Barycentrics    a/(ab + ac - bc) : b/(bc + ba - ca) : c/(ca + cb - ab)
+
+X(87) lies on these lines: {6, 43}
+
+------------------------------------------------------------------------
+
+      X(88) = ISOGONAL CONJUGATE OF X(44)
+
+Trilinears    1/(b + c - 2a) : 1/(c + a - 2b) : 1/(a + b - 2c)
+Barycentrics    a/(b + c - 2a) : b/(c + a - 2b) : c/(a + b - 2c)
+
+X(88) lies on these lines: {1, 100}, {2, 45}, {6, 89}
+
+------------------------------------------------------------------------
+
+      X(89) = ISOGONAL CONJUGATE OF X(45)
+
+Trilinears    1/(2b + 2c - a) : 1/(2c + 2a - b) : 1/(2a + 2b - c)
+Barycentrics    a/(2b + 2c - a) : b/(2c + 2a - b) : c/(2a + 2b - c)
+
+X(89) lies on these lines: {2, 44}, {6, 88}
+
+------------------------------------------------------------------------
+
+      X(90) = X(3)-CROSS CONJUGATE OF X(1)
+
+Trilinears    1/(cos B + cos C - cos A) : 1/(cos C + cos A - cos B) : 1/(cos A + cos B - cos C)
+Trilinears    1/(a^3 + a^2 (b + c) - a (b^2 + c^2) - (b - c)^2 (b + c)) : :
+Barycentrics    a/(cos B + cos C - cos A) : b/(cos C + cos A - cos B) : c/(cos A + cos B - cos C)
+
+X(90) lies on these lines: {4, 46}, {9, 35}, {33, 47}, {36, 84}, {40, 80}, {57, 79}
+
+------------------------------------------------------------------------
+
+      X(91) = ISOGONAL CONJUGATE OF X(47)
+
+Trilinears    sec 2A : sec 2B : sec 2C
+Barycentrics    sin A sec 2A : sin B sec 2B : sin C sec 2C
+Trilinears    cot A tan 2A : :
+
+X(91) lies on these lines: {47, 92}, {65, 68}
+
+------------------------------------------------------------------------
+
+      X(92) = CEVAPOINT OF INCENTER AND CLAWSON POINT
+
+Trilinears    csc 2A : csc 2B : csc 2C
+Trilinears    cot A + tan A : :
+Barycentrics    sec A : sec B : sec C
+
+X(92) lies on these lines: {1, 29}, {4, 8}, {19, 27}, {47, 91}
+
+------------------------------------------------------------------------
+
+      X(93) = ISOGONAL CONJUGATE OF X(49)
+
+Trilinears    sec 3A : sec 3B : sec 3C
+Barycentrics    sin A sec 3A : sin B sec 3B : sin C sec 3C
+Barycentrics    1/(a^2 (a^2 - b^2 - c^2) (a^4 + b^4 + c^4 - 2 a^2 b^2 - 2 a^2 c^2 - b^2 c^2)) : :
+
+X(93) lies on these lines: {49, 94}
+
+------------------------------------------------------------------------
+
+      X(94) = ISOGONAL CONJUGATE OF X(50)
+
+Trilinears    csc 3A : csc 3B : csc 3C
+Barycentrics    sin A csc 3A : sin B csc 3B : sin C csc 3C
+Barycentrics    b^2 c^2 / ((a^2 - b^2 - c^2)^2 - b^2 c^2) : :
+
+X(94) lies on these lines: {23, 98}, {49, 93}
+
+------------------------------------------------------------------------
+
+      X(95) = CEVAPOINT OF CENTROID AND CIRCUMCENTER
+
+Trilinears    b^2 c^2 sec(B - C) : :
+
+X(95) lies on these lines: {2, 97}, {54, 69}, {76, 96}
+
+------------------------------------------------------------------------
+
+      X(96) = ISOGONAL CONJUGATE OF X(52)
+
+Trilinears    sec 2A sec(B - C) : sec 2B sec(C - A) : sec 2C sec(A - B)
+Barycentrics    a sec 2A sec(B - C) : b sec 2B sec(C - A) : c sec 2C sec(A - B)
+
+X(96) lies on these lines: {2, 54}, {76, 95}
+
+------------------------------------------------------------------------
+
+      X(97) = ISOGONAL CONJUGATE OF X(53)
+
+Trilinears    cot A sec(B - C) : cot B sec(C - A) : cot C sec(A - B)
+Barycentrics    cos A sec(B - C) : cos B sec(C - A) : cos C sec(A - B)
+
+X(97) lies on these lines: {2, 95}, {3, 54}
+
+------------------------------------------------------------------------
+
+      X(98) = TARRY POINT
+
+Trilinears    sec(A + ω) : sec(B + ω) : sec(C + ω)
+Trilinears    bc/(b^4 + c^4 - a^2 b^2 - a^2 c^2 ) : :
+Barycentrics    1/(b^4 + c^4 - a^2 b^2 - a^2 c^2 ) : :
+Tripolars    |cos(A + ω)| : :
+Tripolars    |a (b^4 + c^4 - a^2 b^2 - a^2 c^2)| : :
+
+X(98) lies on these lines: {3, 76}, {4, 32}, {5, 83}, {23, 94}
+
+------------------------------------------------------------------------
+
+      X(99) = STEINER POINT
+
+Trilinears    bc/(b^2 - c^2 ) : ca/(c^2 - a^2 ) : ab/(a^2 - b^2 )
+Trilinears    b^2 c^2 csc(B - C) : c^2 a^2 csc(C - A) : a^2 b^2 csc(A - B)
+Barycentrics    1/(b^2 - c^2 ) : 1/(c^2 - a^2 ) : 1/(a^2 - b^2 )
+Barycentrics    d(A,L) : : , where d = directed distance and L = X(115)X(125)
+Tripolars    |a (b^2 - c^2)| : :
+
+X(99) lies on these lines: {3, 76}, {39, 83}, {69, 74}
+
+------------------------------------------------------------------------
+
+      X(100) = ANTICOMPLEMENT OF FEUERBACH POINT
+
+Trilinears    1/(b - c) : :
+Trilinears    (a - b)(a - c) : :
+Barycentrics    a*(a - b)*(a - c) : :
+Barycentrics    a/(b - c) : :
+Tripolars    |b - c| : :
+
+X(100) lies on these lines: {1, 88}, {2, 11}, {3, 8}, {10, 21}, {31, 43}, {40, 78}, {42, 81}, {72, 74}
